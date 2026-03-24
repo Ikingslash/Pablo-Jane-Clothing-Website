@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'neutral-medium';
+    src: url('/fonts/neutral-medium.otf') format('opentype');
+}
+
+@font-face {
+    font-family: 'neutral-bold';
+    src: url('/fonts/neutral-bold.otf') format('opentype');
+}
